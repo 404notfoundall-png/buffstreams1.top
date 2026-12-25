@@ -22,9 +22,9 @@
   function cleanUrl(u) { var s = String(u || '').trim(); if (!s) return ''; if (s.indexOf('//') === 0) return 'https:' + s; if (s.indexOf('http://') === 0) return 'https://' + s.slice(7); return s; }
   function initials(n) { var p = String(n || '').trim().split(/\s+/).filter(Boolean); return p.length ? p.slice(0, 2).map(function(x) { return x.charAt(0); }).join('').toUpperCase() : '?'; }
 
-  /* Watch page link — external hosting with domain context */
+  /* Watch page link — sirf ?id= (jaisa aap ke sample URL mein hai) */
   function watchHref(id) {
-    return EXTERNAL_WATCH + '?id=' + encodeURIComponent(id) + '&from=' + encodeURIComponent(SITE_ORIGIN);
+    return EXTERNAL_WATCH + '?id=' + encodeURIComponent(id);
   }
 
   var HOME_ARTICLE = '<h2>Buffstreams1.top Guide — BuffStreams, Crackstreams, Streameast &amp; Reddit Streams Schedule</h2>' +
